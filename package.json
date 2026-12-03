@@ -1,0 +1,14 @@
+{
+  "name": "should-i-agree",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "vendor": "esbuild node_modules/@anthropic-ai/sdk/index.mjs --bundle --format=esm --platform=browser --outfile=extension/vendor/anthropic.js",
+    "test": "node test.mjs",
+    "zip": "cd extension && zip -qr ../should-i-agree.zip . -x \"*.DS_Store\" -x \"icons/icon.svg\""
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "1.16.0",
+    "esbuild": "0.28.2"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 360px; margin: 0; padding: 14px; font: 14px/1.4 system-ui, -apple-system, sans-serif; color: #101828; }
+  h1 { font-size: 12px; font-weight: 600; color: #667085; margin: 0 0 10px; display: flex; justify-content: space-between; }
+  .head { border-left: 5px solid; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
+  .head .word { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+  .head .headline { font-size: 17px; font-weight: 650; margin-top: 2px; }
+  .bad { background: #fef3f2; border-color: #d92d20; color: #912018; }
+  .caution { background: #fffaeb; border-color: #dc6803; color: #93370d; }
+  .ok { background: #ecfdf3; border-color: #079455; color: #085d3a; }
+  .head .headline { color: #101828; }
+  ul { list-style: none; padding: 0; margin: 0 0 8px; }
+  li summary { cursor: pointer; padding: 5px 6px; margin-bottom: 2px; border-radius: 6px; font-weight: 550; color: #101828; }
+  li summary.meh, li summary.good { background: none; }
+  blockquote { margin: 0 0 6px 22px; padding-left: 8px; border-left: 2px solid #d0d5dd; color: #475467; font-size: 12.5px; }
+  .action { background: #f2f4f7; border-radius: 8px; padding: 8px 10px; margin: 8px 0; }
+  .more > summary { cursor: pointer; color: #475467; margin: 6px 0; }
+  footer { border-top: 1px solid #eaecf0; margin-top: 10px; padding-top: 8px; font-size: 12px; color: #475467; display: grid; gap: 3px; }
+  .muted { color: #98a2b3; }
+  .error { color: #b42318; }
+  input { width: 100%; box-sizing: border-box; padding: 8px; margin: 6px 0; border: 1px solid #d0d5dd; border-radius: 6px; }
+  button { padding: 7px 12px; border: 0; border-radius: 6px; background: #101828; color: #fff; cursor: pointer; margin: 4px 4px 0 0; }
+  button.link { background: #f2f4f7; color: #101828; display: block; width: 100%; text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  a { color: #175cd3; }
+  .spin { display: inline-block; width: 12px; height: 12px; border: 2px solid #d0d5dd; border-top-color: #101828; border-radius: 50%; animation: s 0.8s linear infinite; vertical-align: -2px; margin-right: 6px; }
+  @keyframes s { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+  <h1><span>Should I agree?</span><span id="host"></span></h1>
+  <main id="app"></main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
